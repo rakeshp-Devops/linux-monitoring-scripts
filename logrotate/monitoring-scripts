@@ -1,0 +1,12 @@
+/var/log/cassandra_health.log
+/var/log/zk_health.log
+/var/log/disk_alert.log
+{
+    daily
+    rotate 14
+    compress
+    delaycompress
+    missingok
+    notifempty
+    create 0644 root root
+}
